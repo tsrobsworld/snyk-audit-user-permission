@@ -1,0 +1,31 @@
+{
+  "data": [
+    {
+      "id": "gmem-1",
+      "type": "group_memberships",
+      "relationships": {
+        "role": {
+          "data": {
+            "attributes": {
+              "name": "Group Admin"
+            },
+            "id": "grole-1",
+            "type": "group_role"
+          }
+        },
+        "user": {
+          "data": {
+            "attributes": {
+              "email": "admin@test.com",
+              "login_method": "saml",
+              "username": "admin"
+            },
+            "id": "user-1",
+            "type": "user"
+          }
+        }
+      }
+    }
+  ],
+  "links": {}
+}

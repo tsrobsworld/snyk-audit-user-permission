@@ -1,0 +1,7 @@
+/bin/
+/dist/
+*.json
+!testdata/**/*.json
+*_implementation_plan
+.DS_Store
+coverage.out

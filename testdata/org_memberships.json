@@ -1,0 +1,47 @@
+{
+  "data": [
+    {
+      "attributes": {
+        "created_at": "2022-03-16T00:00:00Z"
+      },
+      "id": "mem-1",
+      "relationships": {
+        "org": {
+          "data": {
+            "attributes": {
+              "name": "Example org"
+            },
+            "id": "org-1",
+            "type": "org"
+          }
+        },
+        "role": {
+          "data": {
+            "attributes": {
+              "name": "Admin role"
+            },
+            "id": "role-1",
+            "type": "org_role"
+          }
+        },
+        "user": {
+          "data": {
+            "attributes": {
+              "email": "user@test.com",
+              "login_method": "github",
+              "name": "User2",
+              "username": "user2"
+            },
+            "id": "user-1",
+            "type": "user"
+          }
+        }
+      },
+      "type": "org_memberships"
+    }
+  ],
+  "jsonapi": {
+    "version": "1.0"
+  },
+  "links": {}
+}
